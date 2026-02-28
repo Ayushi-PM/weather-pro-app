@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>Weather Pro</h1>
+
+    <div class="search-container">
+        <input type="text" id="locationInput" placeholder="Enter city">
+        <button onclick="getWeatherByCity()">Search</button>
+        <button class="location-btn" onclick="getWeatherByLocation()">📍</button>
+        <button onclick="toggleUnit()">°C / °F</button>
+    </div>
+
+    <div id="loading" class="hidden">Loading...</div>
+    <div id="errorMessage" class="error hidden"></div>
+
+    <div id="currentWeather" class="current hidden">
+        <h2 id="cityName"></h2>
+        <img id="weatherIcon">
+        <p class="temp" id="temperature"></p>
+        <p id="condition"></p>
+    </div>
+
+    <div id="forecast" class="forecast hidden"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
